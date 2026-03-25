@@ -1,0 +1,20 @@
+# Django essentials
+__pycache__/
+*.py[cod]
+*$py.class
+db.sqlite3
+db.sqlite3-journal
+/static/
+/media/
+
+# Environments (your specific folder is djangoenv)
+djangoenv/
+.env
+venv/
+env/
+
+# IDE and Lab specific
+.theia/
+.vscode/
+.idea/
+*.log
